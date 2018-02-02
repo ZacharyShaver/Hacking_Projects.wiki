@@ -1,4 +1,20 @@
+
+
+
+
+
+
+
+
+
+
+
+
 # Getting Started
+
+Test preformed by Zachary Shaver 
+ February 2, 2018
+
 ## Purpose 
 1. to locate and edit memory addresses in the game
 ## Hypothesis 
@@ -67,3 +83,8 @@ heres what will happen
 * go hit them and see the results 
 
 [Video Showing Results](https://www.youtube.com/watch?v=vcNkHINMrf0)
+
+The memory hack was found to be reproducible and reliable with the same methods used 
+
+Thank you for reading 
+-Zachary Shaver 
