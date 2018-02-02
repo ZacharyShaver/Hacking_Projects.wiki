@@ -86,5 +86,13 @@ heres what will happen
 
 The memory hack was found to be reproducible and reliable with the same methods used 
 
+# Conclusion
+from this experience i learned that this program can be used in ways that are not intended to
+vulnerabilities will always be found if you look close enough
+Can this sort of hack be prevented?
+with clever programming a programmer not only plans for immediate risks but also risks that will pop up in the future
+this leads directly into my next project of hacking a neural network i will create
+
+
 Thank you for reading 
 -Zachary Shaver 
